@@ -1,0 +1,97 @@
+.content{
+    display: grid;
+    grid-template-columns: repeat(3);
+    grid-template-rows: repeat(4);
+    width: 100%;
+    height: 100%;
+    background-color: rgb(10, 17, 71);
+}
+.logo-bar{
+    width: 900px;
+    background-color: rgb(10, 27, 67);
+    border: 2px solid;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 9px;
+    position: relative;
+    right: -320px;
+}
+.moon{
+    border-radius: 9px;
+    cursor: pointer;
+}
+h2{
+    color: white;
+    position: relative;
+    right: -320px;
+    top: 20px;
+}
+.B{
+    color: white;
+    background-color: transparent;
+    border-radius: 30px;
+    border: 1px solid wheat;
+    font-size: 20px;
+    padding: 10px;
+    position: relative;
+    right: -1000px;
+    top: -30px;
+    cursor: pointer;
+}
+.box1{
+    border: 1px solid white;
+    width: 310px;
+    height: 160px;
+    border-radius: 29px;
+    position: relative;
+    right: -314px;
+}
+.btn{
+    border-radius: 9px;
+    position: relative;
+    margin: 12px;
+}
+h3{
+    color: white;
+    position: relative;
+    top: -80px;
+    right: -94px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{
+    color: white;
+    margin: 8px;
+    margin-top: -70px;
+    right: -96px;
+    font-size: 13px;
+}
+.c{
+    margin: 20px;
+    margin-top: -10px;
+    border-radius: 19px;
+    padding: 8px;
+}
+.box2{
+    width: 50px;
+    height: 20px;
+    background-color: red;
+    border-radius: 19px;
+    position: relative;
+    right: -230px;
+    margin-top: -50px;
+}
+.pbox{
+    width: 20px;
+    height: 20px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid;
+    border-radius: 30px;
+    position: relative;
+    top: -1px;
+    cursor: pointer;
+    
+}
+.box2 input{
+    display: none;
+}
